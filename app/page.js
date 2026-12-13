@@ -217,7 +217,7 @@ function Nav() {
     { href: 'https://www.linkedin.com/in/kumari-lucky-raj-2a52b0323/', label: 'LinkedIn ↗', external: true },
     { href: 'mailto:kumari.lucky.raj.cse.2023@tint.edu.in', label: 'Email ↗', external: false },
     {
-  href: '/KUMARI LUCKY RAJ__RESUME_DEVELOPER (2).pdf',
+  href: '/Kumari_Lucky_Raj_Resume_Updated.pdf',
   label: 'Resume ↗',
   external: true
 },
@@ -259,7 +259,7 @@ function Nav() {
             <a key={label} href={href} target={ext?'_blank':undefined} rel={ext?'noopener noreferrer':undefined}
               style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{label}</a>
           ))}
-          <a href="/KUMARI LUCKY RAJ__RESUME_DEVELOPER (2).pdf" target="_blank" rel="noopener noreferrer"
+          <a href="/Kumari_Lucky_Raj_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer"
             style={{...linkStyle,padding:'6px 10px',border:'1px solid rgba(0,255,231,.2)',borderRadius:4,color:'var(--neon)'}}
             onMouseEnter={hoverOn} onMouseLeave={hoverOff}>Resume ↗</a>
           <a href="/contact" style={{...linkStyle,padding:'6px 12px',border:'1px solid rgba(0,255,231,.28)',borderRadius:4,color:'#d9fffb',boxShadow:'0 0 10px rgba(0,255,231,.08)'}}
@@ -444,10 +444,12 @@ function SectionHead({ num, title }) {
 
 const PROJECTS = [
   { title:'LogWatch AI',url:'https://logwatchai.vercel.app/',github:'https://github.com/kumariluckyraj/LogWatch-AI',desc:'AI-powered platform for safe deployments and real-time system reliability using intelligent traffic routing, RAG-based log analysis, autonomous self-healing agents, and Nmap-powered network monitoring.',stack:['React','JavaScript','Pinecone','Nmap','MongoDB','Huggingface','Groq'],id:'P001' },
+  { title:'Agent Guardrail Gateway',url:'https://guardrail-gateway-five.vercel.app/',github:'https://github.com/kumariluckyraj/guardrail-gateway',desc:'AI security layer that controls and monitors AI agent actions through permission management and rate limiting, ensuring agents perform only authorized operations.',stack:['Next.js','FastAPI','Redis','LangGraph','Groq'],id:'P005' },
   { title:'CareerCraft AI',url:'https://careercraftai-seven.vercel.app/',github:'https://github.com/kumariluckyraj/Career_Craft_AI',desc:'AI-powered platform to generate GitHub READMEs, create repositories, optimize LinkedIn profiles, and analyze resumes using fine-tuned NLP models and Gemini APIs.',stack:['Next.js','JavaScript','MongoDB','Fine Tuning','Gemini API'],id:'P002' },
   { title:'UrbanFix AI',url:'https://urban-fix-ai-nine.vercel.app/',github:'https://github.com/kumariluckyraj/UrbanFix_AI',desc:'AI-powered civic issue reporting system leveraging Agentic AI workflows, RAG, and LLMs to detect duplicate complaints, prioritize issues, and auto-assign departments.',stack:['Next.js','MongoDB','JavaScript','Pinecone','Groq'],id:'P003' },
   { title:'Equicraft',url:'https://equicraft.vercel.app/',github:'https://github.com/kumariluckyraj/Equicraft_AI',desc:'Platform for sustainable business models generating fair livelihoods, preserving cultural heritage, and promoting equitable growth using RAG.',stack:['Next.js','JavaScript','Pinecone','MongoDB','Groq'],id:'P004' },
 ]
+
 
 function Projects() {
   return (
@@ -539,6 +541,8 @@ function ProjectRow({ title, url, github, desc, stack, id, right }) {
 const EXPERIENCE = [
   { role:'Full Stack Web Developer',company:'Tending To Infinity Academy',url:'https://tendingtoinfinityacademy.com/',period:'July 2025 – Present',desc:'Architected student-educator learning platform with Next.js, Express.js, PostgreSQL, and REST APIs. Implemented authentication, course management, and real-time features.',active:true },
   { role:'Full Stack App Developer',company:'Tending To Infinity Academy',url:'https://tendingtoinfinityacademy.com/',period:'Feb 2026 - Present',desc:'Built a multi-role mobile application using React Native and Expo with separate interfaces for students, educators, and admins, featuring role-based access, content management, and seamless user interactions.',active:true },
+  { role:'AI & Systems Associate',company:'CreatED',period:'June 2026 – Aug 2026',desc:'Built AI-powered educational tools, custom CRM modules, and workflow automations using Zapier and APIs. Developed backend systems and project planning tools to automate operations.',active:false },
+  { role:'Full Stack AI Developer',company:'B2World',period:'May 2026 – Aug 2026',desc:'Developed an e-commerce web app with an AI chatbot where vendors upload products and customers buy them. Built pages and backend APIs using Next.js, TypeScript, Express.js, PostgreSQL, and Groq AI.',active:false },
   { role:"Freelance Full Stack Web Developer",company:"Mom's Kitchen",url:'https://momkitchen-seven.vercel.app',period:'March 2026 - April 2026',desc:'Developed and deployed a responsive restaurant website using modern full-stack technologies, improving online presence and customer engagement.',active:false },
 ]
 
